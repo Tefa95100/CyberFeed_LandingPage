@@ -263,31 +263,6 @@ img {
   text-decoration: underline;
 }
 
-/* Deliverables */
-
-.deliverables-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-  margin-top: 1.5rem;
-}
-
-.deliverable-card {
-  background-color: #ffffff;
-  border-radius: 0.75rem;
-  padding: 1rem 1.25rem;
-  border: 1px solid #e2e8f0;
-}
-
-.deliverable-card h3 {
-  margin: 0 0 0.5rem 0;
-}
-
-.deliverable-card a {
-  color: #2563eb;
-  word-break: break-all;
-}
-
 /* Footer */
 
 .site-footer {
